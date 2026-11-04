@@ -21,6 +21,11 @@ Als Grundlage habe ich einen Guide von Core Electronics verwendet und versucht, 
 - SD-Kartenleser und -schreiber
 - Offizielles Raspberry Pi Netzteil (USB-C)
 
+  ## Bilder
+
+### Hardware-Aufbau
+![Platzhalter Hardware-Aufbau](bilder/platzhalter_hardware_aufbau.png)
+
 ## Verwendete Software
 
 - Raspberry Pi OS
@@ -50,6 +55,11 @@ Das Erkennen der RFID-Tags und das Auslesen ihrer UIDs haben nach einigen Versuc
 Mein ursprüngliches Ziel war es, die UID und weitere Informationen eines vorhandenen RFID-Chips auszulesen und auf einen anderen Chip zu übertragen.
 
 Die UID befindet sich bei MIFARE Classic im Herstellerblock (Block 0, Sektor 0). Bei normalen MIFARE Classic Tags lässt sie sich allerdings nicht einfach verändern.
+
+
+### RFID-Auslesen
+![Platzhalter RFID-Auslesen](bilder/platzhalter_rfid_auslesen.png)
+
 
 ## Probleme und Fehlersuche
 
