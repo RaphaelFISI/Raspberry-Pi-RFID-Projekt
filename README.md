@@ -93,10 +93,14 @@ Durch die Fehlersuche habe ich mich zum ersten Mal näher mit virtuellen Python-
 
 ## Mein Fazit
 
-Auch wenn nicht alles wie geplant funktioniert hat, habe ich einiges gelernt.
+Auch wenn ich nicht alle Ziele des Projekts erreichen konnte, habe ich einiges dazugelernt.
 
-Ich habe zum ersten Mal einen Raspberry Pi selbst eingerichtet, ein Betriebssystem auf eine microSD-Karte geschrieben und zusätzliche Hardware angeschlossen.
+Ich habe zum ersten Mal einen Raspberry Pi selbst eingerichtet, zusätzliche Hardware angeschlossen und erste Erfahrungen mit Python und der Thonny IDE gesammelt.
 
-Außerdem habe ich gelernt, wie man einen Raspberry Pi über das Netzwerk fernsteuert und wie man mit Python-Bibliotheken und Installationsproblemen umgeht.
+Besonders interessant fand ich die Fehlersuche bei der Installation der Python-Bibliotheken. Dabei habe ich mich mit virtuellen Python-Umgebungen beschäftigt und besser verstanden, warum Linux bestimmte Bereiche der Python-Installation schützt und wie man mit solchen Einschränkungen umgehen kann.
 
-Es war mein erstes Projekt dieser Art und eine gute Möglichkeit, neben meiner Umschulung praktische Erfahrungen zu sammeln.
+Auch die Einrichtung von Raspberry Pi Connect war für mich hilfreich, da ich dadurch gelernt habe, den Raspberry Pi über das Netzwerk von meinem normalen Computer aus zu steuern.
+
+Das Auslesen der RFID-Tags hat am Ende funktioniert. Das Schreiben eigener Daten auf die Tags konnte ich dagegen nicht erfolgreich umsetzen.
+
+Insgesamt war das Projekt eine gute Möglichkeit, praktische Erfahrungen zu sammeln, selbstständig nach Lösungen zu suchen und mich mit Themen auseinanderzusetzen, die über den bisherigen Unterricht hinausgehen.
