@@ -65,7 +65,7 @@ Das Schreiben eigener Daten auf die Tags hat dagegen leider nicht funktioniert. 
 
 Auch wenn nicht alles wie geplant funktioniert hat, habe ich einiges gelernt.
 
-Ich habe zum ersten Mal einen Raspberry Pi selbst eingerichtet, ein Betriebssystem auf eine microSD-Karte geschrieben, zusätzliche Hardware angeschlossen und mich mit I²C beschäftigt.
+Ich habe zum ersten Mal einen Raspberry Pi selbst eingerichtet, ein Betriebssystem auf eine microSD-Karte geschrieben und zusätzliche Hardware angeschlossen.
 
 Außerdem habe ich gelernt, wie man einen Raspberry Pi über das Netzwerk fernsteuert und wie man mit Python-Bibliotheken und Installationsproblemen umgeht.
 
