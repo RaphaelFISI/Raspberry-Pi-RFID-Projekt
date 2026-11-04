@@ -63,13 +63,33 @@ Die UID befindet sich bei MIFARE Classic im Herstellerblock (Block 0, Sektor 0).
 
 ## Probleme und Fehlersuche
 
-Bei der Installation der benötigten Python-Bibliotheken bin ich auf Schwierigkeiten gestoßen. Unter anderem erhielt ich bei der Installation über `pip` die Fehlermeldung `externally-managed-environment` (PEP 668).
+### Problem mit der Installation der Python-Bibliotheken
 
-Daraufhin habe ich mich über die Fehlermeldung informiert und verschiedene Lösungen ausprobiert. Dabei habe ich mich auch mit virtuellen Python-Umgebungen und der Paketverwaltung von Thonny beschäftigt.
+Bei der Installation der benötigten PiicoDev-Bibliotheken über `pip` bin ich auf die Fehlermeldung `externally-managed-environment` (PEP 668) gestoßen.
 
-Nach mehreren Versuchen konnte ich die Installationsprobleme beheben und die RFID-Tags erfolgreich auslesen.
+Zunächst wusste ich nicht genau, was diese Fehlermeldung bedeutet. Nach etwas Recherche habe ich herausgefunden, dass Raspberry Pi OS die systemweite Python-Installation schützt. Dadurch soll verhindert werden, dass man mit `pip` versehentlich wichtige Systempakete verändert.
+
+### Mein Lösungsansatz
+
+Ich habe mich daraufhin mit virtuellen Python-Umgebungen beschäftigt. Dabei habe ich gelernt, dass man damit eine getrennte Python-Umgebung erstellen kann, in der sich eigene Bibliotheken installieren lassen, ohne die systemweite Python-Installation zu verändern.
+
+Dazu habe ich verschiedene Schritte ausprobiert:
+
+1. Zunächst habe ich die benötigten Pakete für virtuelle Umgebungen installiert.
+2. Anschließend habe ich mit `python3 -m venv ~/piicodev-env` eine eigene virtuelle Umgebung erstellt.
+3. Mit `source ~/piicodev-env/bin/activate` habe ich diese aktiviert.
+4. Danach habe ich versucht, die benötigten PiicoDev-Bibliotheken innerhalb dieser Umgebung zu installieren.
+5. Zusätzlich musste ich mich damit beschäftigen, wie Thonny den richtigen Python-Interpreter verwendet, damit die installierten Bibliotheken auch dort verfügbar sind.
+
+Nach einigen Versuchen und Anpassungen konnte ich die Installationsprobleme beheben.
+
+### Ergebnis
+
+Anschließend konnte ich die RFID-Tags erfolgreich erkennen und ihre UIDs auslesen.
 
 Das Schreiben eigener Daten auf die Tags hat dagegen leider nicht funktioniert. Diesen Teil des Projekts konnte ich nicht abschließen.
+
+Durch die Fehlersuche habe ich mich zum ersten Mal näher mit virtuellen Python-Umgebungen, der Paketverwaltung unter Linux und der Verbindung zwischen einer Python-Umgebung und einer IDE beschäftigt.
 
 ## Mein Fazit
 
