@@ -28,7 +28,6 @@ Als Grundlage habe ich einen Guide von Core Electronics verwendet und versucht, 
 - Raspberry Pi Connect
 - Python und Thonny IDE
 - PiicoDev-Bibliotheken
-- I²C
 
 ## Umsetzung
 
@@ -38,7 +37,7 @@ Anfangs habe ich den Raspberry Pi mit einem Bildschirm, einer Tastatur und einer
 
 Damit konnte ich anschließend über meinen normalen Computer und einen Browser auf den Raspberry Pi zugreifen und ihn fernsteuern.
 
-Danach habe ich den PiicoDev Adapter am Raspberry Pi angebracht, das RFID-Modul mit dem 50-mm-Kabel angeschlossen und die I²C-Schnittstelle aktiviert.
+Danach habe ich den PiicoDev Adapter am Raspberry Pi angebracht, und das RFID-Modul mit dem 50-mm-Kabel angeschlossen-
 
 ## Python und RFID
 
