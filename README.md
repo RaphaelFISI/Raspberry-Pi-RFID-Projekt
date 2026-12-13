@@ -24,7 +24,7 @@ Als Grundlage habe ich einen Guide von Core Electronics verwendet und versucht, 
   ## Bilder
 
 ### Hardware-Aufbau
-![Platzhalter Hardware-Aufbau](bilder/platzhalter_hardware_aufbau.png)
+![Platzhalter Hardware-Aufbau](bilder/Raspberry RFID RK.png)
 
 ## Verwendete Software
 
