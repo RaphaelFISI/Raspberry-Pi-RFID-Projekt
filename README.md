@@ -57,10 +57,6 @@ Mein ursprüngliches Ziel war es, die UID und weitere Informationen eines vorhan
 Die UID befindet sich bei MIFARE Classic im Herstellerblock (Block 0, Sektor 0). Bei normalen MIFARE Classic Tags lässt sie sich allerdings nicht einfach verändern.
 
 
-### RFID-Auslesen
-![Platzhalter RFID-Auslesen](bilder/platzhalter_rfid_auslesen.png)
-
-
 ## Probleme und Fehlersuche
 
 ### Problem mit der Installation der Python-Bibliotheken
