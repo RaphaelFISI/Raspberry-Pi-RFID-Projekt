@@ -24,7 +24,7 @@ Als Grundlage habe ich einen Guide von Core Electronics verwendet und versucht, 
   ## Bilder
 
 ### Hardware-Aufbau
-![Raspberry RFID RK](images/Raspberry%20RFID%20RK.jpg)
+![Raspberry RFID RK](Raspberry%20RFID%20RK.jpeg)
 
 ## Verwendete Software
 
